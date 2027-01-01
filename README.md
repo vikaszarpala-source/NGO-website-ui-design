@@ -15,7 +15,7 @@ The objective of this project was to design a visually appealing and user-friend
 
 [![NGO Website Home Page](home-page.png)](https://www.figma.com/design/on7xb5UZDKgChCqMti9GSk/NGO-Website-Design?node-id=0-1&t=Igr1AclyGi5je7N4-1)
 
-**Click the image above to view the original design in Figma.**g)
+**Click the screenshot above to view the original design in Figma..**g)
 
 ## Figma Design
 
