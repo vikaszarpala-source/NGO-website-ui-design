@@ -46,13 +46,3 @@ This project was completed as part of my unpaid internship. It provided me with 
 ---
 
 **Created by:** Vikas Zarpala
-
-
-
-## Project Preview
-
-### NGO Website – Home Page
-
-[![NGO Website Home Page](home-page.png)](https://www.figma.com/design/on7xb5UZDKgChCqMti9GSk/NGO-Website-Design?node-id=0-1&t=Igr1AclyGi5je7N4-1)
-
-**Click the image above to view the original design in Figma.**
